@@ -1,3 +1,4 @@
+import copy
 # print("Hellow world23322!")
 
 # print("What is your name ?")
@@ -52,4 +53,40 @@ print(d)
 print(type(3.14))
 
 # {} - dict ,, {1} - set
+
+# loops
+
+val = "awais"
+for x in val:
+    print(x,end="")
+    
+for x in range(len(val)):
+    print(val[x])
+    
+print(val.split())
+
+print(val.replace("a","c"))
+
+
+# shallow , deepcopy, copy
+
+a1 = [1,2]
+b1 = a1
+
+a1.append([1,2])
+
+c1 = a1.copy()
+
+a1.append(4)
+
+d1 = copy.deepcopy(a1)
+
+a1.append(5)
+
+
+print(a1)
+print(b1)
+print(c1)
+print(d1)
+
 
